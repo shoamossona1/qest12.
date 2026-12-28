@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "qest12."
+rootProject.name = "qest12"
 include(":app")
  
