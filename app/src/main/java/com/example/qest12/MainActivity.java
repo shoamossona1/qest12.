@@ -16,6 +16,7 @@ import androidx.core.view.WindowInsetsCompat;
 public class MainActivity extends AppCompatActivity implements View.OnClickListener {
 
     TextView tV;
+    TextView tVRed;
     Button btnRed;
     Button btnBlue ;
     int mone;
@@ -28,6 +29,7 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
         setContentView(R.layout.activity_main);
 
         tV=(TextView) findViewById(R.id.tvScore);
+        tVRed=(TextView) findViewById(R.id.tvScoreRed);
         btnBlue=(Button) findViewById(R.id.btnBlue);
         btnRed=(Button) findViewById(R.id.btnRed);
         btnBlue.setOnClickListener(new View.OnClickListener() {
@@ -51,6 +53,7 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
     @Override
     public void onClick(View view) {
     mone2+=2;
+    tVRed.setText("" + mone2);
     }
 
     public void go(View view){
@@ -58,9 +61,6 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
         Intent intent = new Intent(this, ResultActivity.class);
         intent.putExtra("blueScore",mone);
         intent.putExtra("redScore",mone2);
-
-
-
         startActivity(intent);
 
     }
